@@ -1,19 +1,19 @@
 This tutorial explains the framework using a sample application with a [[package|Package]] "myPackage" which contains a sample view "SampleView". The directory structure of this sample application looks as follows: 
 
-- **home.html:** The entry page which loads the rest of the application
-- **scripts**
-    - **app.js:** The application entry JavaScript file. 
+- **index.html:** The entry page which loads the rest of the application
+- **Scripts**
+    - **app.ts:** The application entry TypeScript file. 
     - **libs:** Contains the Visto JavaScript Library, KnockoutJS, JQuery and other libraries
     - **app:** The application default package
     - **myPackage**: Sample package for this introduction
         - **languages:** Contains JSON files for each language 
         - **viewModels:** Directory which contains the view models
-            - **SampleViewModel.js (optional):** The view model for the view: The view's HTML is bound to this view model using KnockoutJS bindings
+            - **SampleViewModel.ts (optional):** The view model for the view: The view's HTML is bound to this view model using KnockoutJS bindings
         - **views**: Directory which contains the views (HTML and "code-behind")
-            - **SampleView.js (optional):** The "code-behind" of the view
+            - **SampleView.ts (optional):** The "code-behind" of the view
             - **SampleView.html:** The appearance of the view defined as HTML
 
-In the file "app.js" the application navigates to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|Event Methods]]. The next chapter shows how to develop a new view. For more information about pages go to the chapter [[Paging|Paging]]. 
+In the file "app.ts" the application is initialized and the framework is instructed to navigate to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|Event Methods]]. The next chapter shows how to develop a new view. For more information about pages go to the chapter [[Paging|Paging]]. 
 
 ### View HTML
 First, let's have a look at the view's HTML declaration - the file **views/SampleView.html**: 
