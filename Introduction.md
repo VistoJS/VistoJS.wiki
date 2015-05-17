@@ -74,7 +74,7 @@ If needed, it is possible to implement a "code-behind" class for the view in the
 See [[View|View]] for more information. 
 
 ### Paging
-The Visto library supports paging and navigation: It is possible to define a DIV element as page frame and navigate forward and backward between page views in this DIV element. It is even possible to implement **onNavigatedTo**, **onNavigatedFrom** and other [[event methods|Event Methods]] on views and view models which are automatically called by the framework. 
+The Visto library supports [[paging|Paging]] and navigation: It is possible to define a DIV element as page frame and navigate forward and backward between page views in this DIV element. It is even possible to implement **onNavigatedTo**, **onNavigatedFrom** and other [[event methods|Event Methods]] on views and view models which are automatically called by the framework. 
 
 The following code shows how to navigate to the first page in the body HTML element (full page navigation):
 
@@ -90,8 +90,6 @@ To load the sample view as the entry page, the following code can be used in **a
     import visto = require("libs/visto");
     
     visto.initialize("myPackage:MainPage", ["en", "de"]);
-
-See [[Paging|Paging]] for more information. 
 
 ### Internationalization
 The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the **data-translate** attribute. The attributes define a key which is looked up in the JSON file from the "languages" directory for the current language and package: 
