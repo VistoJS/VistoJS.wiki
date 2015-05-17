@@ -2,8 +2,8 @@ The framework provides paging methods to implement a stack-based paging model li
 
 Methods: 
 
-- visto.navigateTo(package, viewName, parameters, completed) 
 - visto.navigateTo(fullViewName, parameters, completed) 
+- visto.navigateTo(package, viewName, parameters, completed) 
     - Navigates to another page. 
     - The fullViewName can be a single string (view name of the [[package|Package]] "app") or view name with package identifier (e.g. `myPackage:myViewName`). To reference views in the same package, you should use the imported package as first parameter: 
 
