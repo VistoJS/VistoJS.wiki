@@ -1,4 +1,4 @@
-This tutorial explains the framework on the sample [[package|Package]] "myPackage" which contains a sample view "SampleView". The directory structure of this sample Visto application can be seen in the following listing: 
+This tutorial explains the framework using a sample application with a [[package|Package]] "myPackage" which contains a sample view "SampleView". The directory structure of this sample application looks as follows: 
 
 - **home.html:** The entry page which loads the rest of the application
 - **scripts**
