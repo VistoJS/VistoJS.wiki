@@ -13,7 +13,7 @@ This tutorial explains the framework using a sample application with a [[package
             - **SampleView.ts (optional):** The "code-behind" of the view
             - **SampleView.html:** The appearance of the view defined as HTML
 
-In the file "app.ts" the application is initialized and the framework is instructed to navigate to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|Event Methods]]. The next chapter shows how to develop a new view. For more information about pages go to the chapter [[Paging|Paging]]. 
+In the file "app.ts" the application is initialized and the framework is instructed to navigate to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|Event Methods]]. The next chapter shows how to develop a new view. Read the chapter [[paging|Paging]] for more information about pages.
 
 ### View HTML
 First, let's have a look at the view's HTML declaration - the file **views/SampleView.html**: 
