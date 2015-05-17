@@ -31,7 +31,7 @@ First, let's have a look at the view's HTML declaration - the file **views/Sampl
         <div id="vId_myDiv"></div>
     </div>
 
-As you can see in the HTML, it is possible to bind variables to the UI and instantiate other views declaratively. See [[View HTML|View_HTML]] for more information. 
+As you can see in the HTML, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. See [[View HTML|View_HTML]] for more information. 
 
 ### View Model
 All bindable variables are declared and instantiated in the view model using KnockoutJS observables. The view model **viewModels/SampleViewModel.ts** in TypeScript: 
