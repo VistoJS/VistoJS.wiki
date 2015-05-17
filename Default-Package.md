@@ -1,1 +1,9 @@
-The default package is `app`. The default package can be changed in the `visto.initialize()` method which is called in the `app.ts` file. 
+The default package is `app`. The default package can be changed in the options provided to the `visto.initialize()` method which is called in the `app.ts` file: 
+
+    import visto = require("libs/visto");
+    
+    visto.initialize(<visto.IVistoOptions>{
+        defaultView: "MainPage",
+        defaultPackage: "myPackage",
+        supportedLanguages: ["en", "de"]
+    });
