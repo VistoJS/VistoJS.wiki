@@ -34,7 +34,7 @@ First, let's have a look at the view's HTML declaration - the file **views/Sampl
 As you can see in the HTML, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. See [[View HTML|View_HTML]] for more information. 
 
 ### View Model
-All bindable variables are declared and instantiated in the view model using KnockoutJS observables. The view model **viewModels/SampleViewModel.ts** in TypeScript: 
+All bindable variables are declared and instantiated in the view model using KnockoutJS observables. Following the view model **viewModels/SampleViewModel.ts** written in TypeScript: 
 
     import visto = module("libs/Visto");
     import ns = module("../views/SampleView");
@@ -55,10 +55,10 @@ The view's parameters which are passed from the view creator can be read using t
 
 By calling **getObservable** or **getObservableArray** it is possible to pass an observable from the outer view into the sub view and let the sub view "write values back" to the outer view by modifying the observable (two-way binding). 
 
-Check out the page [[view model|view_model]] for more information. 
+Check out the page [[view model|View model]] for more information. 
 
 ### View "code-behind"
-If needed, it is possible to implement a "code-behind" class for the view in the **views/SampleView.ts** file. All code which directly interacts with the HTML (e.g. JQuery widget creation, etc.) should be placed in this class. 
+If needed, it is possible to implement a "code-behind" class for the view in the **views/SampleView.ts** file. All code which directly interacts with the HTML DOM (e.g. JQuery widget creation, etc.) should be placed in this class. 
 
     import visto = module("libs/Visto");
     import ns = module("../viewModels/SampleViewModel");
@@ -74,7 +74,7 @@ If needed, it is possible to implement a "code-behind" class for the view in the
 See [[View|View]] for more information. 
 
 ### Paging
-The Visto library supports paging and navigation: It is possible to define a DIV element as page frame and navigate forward and backward between page views in this DIV element. It is even possible to implement **onNavigatedTo**, **onNavigatedFrom** and other [[event methods|Event methods|event_methods|Event_methods]]] on views and view models which are automatically called by the framework. 
+The Visto library supports paging and navigation: It is possible to define a DIV element as page frame and navigate forward and backward between page views in this DIV element. It is even possible to implement **onNavigatedTo**, **onNavigatedFrom** and other [[event methods|Event Methods]] on views and view models which are automatically called by the framework. 
 
 The following code shows how to navigate to the first page in the body HTML element (full page navigation):
 
@@ -94,8 +94,8 @@ To load the sample view as the entry page, the following code can be used in **a
 See [[Paging|Paging]] for more information. 
 
 ### Internationalization
-The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the **data-translate** attribute. The attributes defines a key which is looked up in the JSON file from the "languages" directory for the current language and package: 
+The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the **data-translate** attribute. The attributes define a key which is looked up in the JSON file from the "languages" directory for the current language and package: 
 
     <div data-translate="labelSample"></div>
 
-Because the mechanism also works with KnockoutJS observables, the language can be changed and the whole GUI is immediately changed to the new language. Additionally it is also possible to programmatically read language strings. Check out the page [[internationalization|internationalization]] for more information.
+Because the mechanism also works with KnockoutJS observables, the language can be changed and the whole user interface is immediately changed to the new language. Additionally, it is also possible to programmatically read language strings. Check out the page [[internationalization|Internationalization]] for more information.
