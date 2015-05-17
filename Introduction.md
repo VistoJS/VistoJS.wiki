@@ -1,4 +1,4 @@
-This tutorial explains the framework on the sample [[package|package]] "myPackage" which contains a sample view "SampleView". The directory structure of this sample Visto application can be seen in the following listing: 
+This tutorial explains the framework on the sample [[package|Package]] "myPackage" which contains a sample view "SampleView". The directory structure of this sample Visto application can be seen in the following listing: 
 
 - **home.html:** The entry page which loads the rest of the application
 - **scripts**
@@ -24,8 +24,6 @@ First, let's have a look at the view's HTML declaration - the file **views/Sampl
         <div>Lastname: <span data-bind="lastName"></span></div>
         
         <# -- Load other view (passing const value and observable as parameters) -->
-        <div data-bind="view: { name: 'OtherView', observableParam: lastName }" />
-        <# -- The same using custom tags: -->
         <vs-other-view observable-param="{lastName}" />
         
         <# -- Define HTML element with ID
