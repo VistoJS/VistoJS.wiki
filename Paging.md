@@ -2,10 +2,16 @@ The framework provides paging methods to implement a stack-based paging model li
 
 Methods: 
 
+- visto.navigateTo(package, viewName, parameters, completed) 
 - visto.navigateTo(fullViewName, parameters, completed) 
-    - Navigates on the body HTML element as frame (see `visto.view(...)` method for parameters) 
-    - The viewName can be a single string (view name of the package "app") or an array with the package and the view name (e.g. `["myPackage", "myViewName"]`). You should use the imported module as package name for views in the same [[package|Package]]. 
-    - This method uses the body element as the navigation container. 
+    - Navigates to another page. 
+    - The fullViewName can be a single string (view name of the [[package|Package]] "app") or view name with package identifier (e.g. `myPackage:myViewName`). To reference views in the same package, you should use the imported package as first parameter: 
+
+            import package = module("module");
+            ...
+            visto.navigateTo(package, "myViewName", ...);
+
+    - The method uses the body element as the navigation container. 
 - $(...).navigateTo(...) 
     - Same as visto.navigateTo but using the selected DOM element as navigation frame. 
 - visto.navigateBack(completed) 
