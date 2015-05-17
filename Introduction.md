@@ -13,7 +13,7 @@ This tutorial explains the framework on the sample [[package|Package]] "myPackag
             - **SampleView.js (optional):** The "code-behind" of the view
             - **SampleView.html:** The appearance of the view defined as HTML
 
-In the file "app.js" the application navigates to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|event_methods]]. The next chapter shows how to develop a new view. For more information about pages go to the chapter [[Paging|Paging]]. 
+In the file "app.js" the application navigates to the first page. Each view can be used as page, the only difference is that a page supports more [[event methods|Event Methods]]. The next chapter shows how to develop a new view. For more information about pages go to the chapter [[Paging|Paging]]. 
 
 ### View HTML
 First, let's have a look at the view's HTML declaration - the file **views/SampleView.html**: 
