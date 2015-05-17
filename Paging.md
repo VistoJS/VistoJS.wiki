@@ -5,7 +5,7 @@ Methods:
 - visto.navigateTo(fullViewName, parameters, completed) 
 - visto.navigateTo(package, viewName, parameters, completed) 
     - Navigates to another page. 
-    - The fullViewName can be a single string (view name of the [[package|Package]] "app") or view name with package identifier (e.g. `myPackage:myViewName`). To reference views in the same package, you should use the imported package as first parameter: 
+    - The `fullViewName` parameter is of the form `myViewName` or `myPackageName:myViewName`. If no [[package|Package]] is specified, the view is looked up in the [default package|Default Package]. To reference views in the same package, you should use the imported package as first parameter: 
 
             import visto = module("libs/visto");
             import package = module("module");
