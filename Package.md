@@ -6,7 +6,8 @@ Package best practices:
     
         import visto = module("libs/visto");
         import package = module("module");
-        export class MyPageModel {
+
+        export class MyPageModel extends visto.VistoViewBase {
         	sampleMethod() {
         		visto.navigateTo(package, "Page2");
         	}
