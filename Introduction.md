@@ -8,7 +8,7 @@ This tutorial explains the framework using a sample application with a [[package
     - **myPackage**: Sample package for this introduction
         - **languages:** Contains JSON files for each language 
         - **viewModels:** Directory which contains the view models
-            - **SampleViewModel.ts (optional):** The view model for the view: The view's HTML is bound to this view model using KnockoutJS bindings
+            - **SampleViewModel.ts (optional):** The view model for the view: The view's HTML is bound to this view model using KnockoutJS [[bindings|Bindings]]
         - **views**: Directory which contains the views (HTML and "code-behind")
             - **SampleView.ts (optional):** The "code-behind" of the view
             - **SampleView.html:** The appearance of the view defined as HTML
