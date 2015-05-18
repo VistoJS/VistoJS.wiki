@@ -6,7 +6,7 @@ Every view model must implement `VistoViewModel`:
 
     import visto = import("libs/visto");
     export class MyViewModel extends visto.VistoViewModel {
-
+        ....
     }
 
 Methods on `VistoViewModel` 
