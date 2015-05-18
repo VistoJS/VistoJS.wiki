@@ -5,9 +5,9 @@
 
 **View components:**
 
-- [[View HTML|View_HTML]]: Explanation of the HTML part of a view
+- [[View HTML|View HTML]]: Explanation of the HTML part of a view
 - [[View|View]] "code-behind": Explanation of the view "code-behind" class
-- [[View model|View_model]]: Explanation how to implement the view model class
+- [[View model|View Model]]: Explanation how to implement the view model class
 - [[Event methods|Event Methods]]: Explanation of the available event methods like loaded() or onNavigatedTo()
 
 **Topics:**
