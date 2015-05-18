@@ -29,13 +29,14 @@ Event methods are automatically called by the framework when a particular event 
     - Using this completed callback it is possible to do asynchronous operations in the onNavigatingFrom method 
     - Sample implementation: 
 
+            import common = require("common/main");            
+
             // asynchronous processing
             onNavigatingFrom(type, completed) {
-            	var self = this; 
             	if (type == "back") {
-            		mt.confirm("Navigate back?", "", "YesNo", function(result) {
+            		common.confirm("Navigate back?", "", ConfirmButtons.YesNo, (result) => {
             			completed(result === "yes");
-            		}));
+            		});
             	}
             	else
             		completed(true);
@@ -54,4 +55,3 @@ Event methods are automatically called by the framework when a particular event 
 - initializeDialog(options: DialogOptions) 
     - This method is called to allow the view to change dialog options. 
     - The method is called after the view has been created and before the dialog is shown. 
-
