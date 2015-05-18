@@ -1,4 +1,4 @@
-Event methods are automatically called by the framework when a particular event happens on a view. Some event methods can be implemented on the view and view models, others are only available on page or dialog classes. 
+Event methods are automatically called by the framework when a particular event happens on a view. Some event methods can be implemented on the view and view models, others are only available when the view is used as page or dialog. 
 
 **All view and view model classes**
 

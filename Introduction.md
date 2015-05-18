@@ -33,7 +33,7 @@ First, let's have a look at the view's HTML declaration which can be found in th
         <div id="vId_myDiv"></div>
     </div>
 
-As you can see in the HTML code, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. Also check out [[View HTML|View_HTML]] for more information. 
+As you can see in the HTML code, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. Also check out [[view HTML|View HTML]] for more information. 
 
 ### View Model
 All bindable variables (a.k.a KnockoutJS observables) are declared and instantiated in the view model. Following the view model **viewModels/SampleViewModel.ts**: 
@@ -46,8 +46,11 @@ All bindable variables (a.k.a KnockoutJS observables) are declared and instantia
         lastName = ko.observable<string>();
 
         initialize() {
-            var initialCount = this.parameters.getValue("initialCount"); // read one-time parameter
-            this.lastName = this.parameters.getObservable("lastName"); // read observable parameter
+            // read one-time parameter
+            var initialCount = this.parameters.getValue("initialCount");
+            
+            // read observable parameter
+            this.lastName = this.parameters.getObservable("lastName"); 
         }
     }
 
@@ -63,8 +66,10 @@ If needed, it is possible to implement a "code-behind" class for the view. In ou
 
     export class SampleView extends visto.VistoDialog<ns.SampleViewModel>  {
         loaded() {
-            // TODO
-            var vm = this.viewModel; // view model is fully typed
+            // access correctly typed view model 
+            var vm = this.viewModel; 
+            
+            // get child element
             var myDiv = this.getElement("myDiv");
         }
     }
@@ -90,6 +95,7 @@ To load the `SampleView` as the entry page, use the following initialization cod
     visto.initialize("myPackage:MainPage", ["en", "de"]);
 
 ### Internationalization
+
 The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the **data-translate** attribute. The attributes define a key which is looked up in a language JSON file. These langauge files can be found in the "languages" directory of view's package: 
 
     <div data-translate="labelSample"></div>
