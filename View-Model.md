@@ -17,7 +17,6 @@ Methods on `VistoViewModel`
     - registers a changed callback on the observable. the view model holds a reference to the subscription and closes it on destroy... 
     - See also [[Avoiding memory leaks]]
 
-
 Properties on `VistoViewModel` 
 - view 
     - Reference to the [[view|View]] object. This property should not be used as it creates a high coupling with the view which is against the MVVM pattern. 
