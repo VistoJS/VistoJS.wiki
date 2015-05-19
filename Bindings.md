@@ -45,7 +45,7 @@ A two-way binding is declared and accessed in the same as a one-way binding. The
     
     initialize() {
         this.label = this.parameters.getObservable("label", "myDefaultValue");
-        
-        ...
-        
+
+        ...        
         this.label("newValue"); // Write value back
+    }

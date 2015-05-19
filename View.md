@@ -21,7 +21,7 @@ If you need access to the view's view model, you can extend `VistoView` and spec
         }
     }
 
-Methods of the base class:  
+**Methods of the base class**
 
 - [[Event methods|Event Methods]]
 - getElement(selector: string): JQuery
@@ -29,7 +29,7 @@ Methods of the base class:
 - getElementById(id: string): JQuery
     - Gets a HTML element by ID and resolves "vId_" placeholders
 
-Properties of the base class: 
+**Properties of the base class**
  
 - viewId 
     - ID of the view (vId) 
