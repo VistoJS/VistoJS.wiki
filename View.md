@@ -34,7 +34,7 @@ If you need access to the view's view model, you can extend `VistoView` and spec
 - viewId 
     - ID of the view (vId) 
 - parameters 
-    - Used to access the view's parameters (see [[view parameters|View Parameters]])
+    - Used to access the view's parameters (see [[parameters|Parameters]])
 - viewModel (only available when extending `VistoView` with a view model type)
     - Reference to the associated  view model
 - dialog 
@@ -70,8 +70,8 @@ To avoid problems with multiple view instances you should never use the JQuery s
     	<div id="vId_myDiv"></div>
     </div>
 
-The code in a method of the view "code-behind" class: 
+To load the element in the view "code-behind" class, use the `getElement()` method: 
 
-    this.getElement("myDiv").view("SampleView", { param1: 1, param2: 'test' });
+    var element = this.getElement("myDiv").view("SampleView", { param1: 1, param2: 'test' });
 
-See [[View HTML]]. 
+See [[view HTML|View HTML]]. 

@@ -47,10 +47,10 @@ All bindable variables (a.k.a KnockoutJS observables) are declared and instantia
 
         initialize() {
             // read one-time parameter
-            var initialCount = this.parameters.getValue("initialCount");
+            var initialCount = this.parameters.getNumber("initialCount");
             
             // read observable parameter
-            this.lastName = this.parameters.getObservable("lastName"); 
+            this.lastName = this.parameters.getObservableString("lastName"); 
         }
     }
 

@@ -13,3 +13,30 @@ If no package attribute is defined, then the same package as the parent view is 
 Because the `label` attribute contains a computed value, its content is translated to a KnockoutJS computable:
 
     <div data-bind="{ label = ko.computed(firstName() + ' ' lastName()) }" />
+    
+The children of custom tags are automatically converted to complex parameters. Assuming we have the following tag: 
+
+    <vs-tab-control package="common">
+        <my-object x="Foo" y="Bar" />
+        <my-collection>
+            <my-item a="Foo" b="Foo" />
+            <my-item a="Bar" b="Bar" />
+        </my-collection>
+    </vs-tab-control>
+
+Each direct child of a custom tag represents a parameter key. If the child has children then they get converted to an array of objects. The tabs can now be read using the `getObject()` method: 
+
+    var myObject = this.parameters.getObject<any>("myObject");
+    var myCollection = this.parameters.getObject<any>("myCollection");
+    
+The object in the `myCollection` variable now has the following structure: 
+
+    [
+        { a = "Foo", b = "Foo" },
+        { a = "Bar", b = "Bar" },
+    ]
+
+When the parameters also support one-way or two-way bindings (e.g. when passed via observables), then they should be read this way: 
+    
+    var myObject = this.parameters.getObservableObject<any>("myObject");
+    var myCollection = this.parameters.getObservableArray<any>("myCollection");

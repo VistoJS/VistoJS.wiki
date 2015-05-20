@@ -13,12 +13,13 @@
 
 - [[Paging|Paging]]: Explains the paging and navigation mechanisms
 - [[Dialogs|Dialogs]]: Explains how to show views as dialogs
+- [[Package|Package]]: Some information about packages and how you should implement them
 - [[Internationalization|Internationalization]]: Shows how to translate the GUI in multiple languages
+- [[Loading screen|Loading Screen]]
+- [[Best practices|Best Practices]]
+
+**Advanced topics:**
+- [[Page Restore|Page Restore]]
 - [[Avoiding memory leaks|Avoiding memory leaks]]: Shows some techniques to avoid memory leaks
 - [[Implement own KnockoutJS bindings|Implement own KnockoutJS bindings]]: Explains how to implement custom knockout bindings
-- [[Package|Package]]: Some information about packages and how you should implement them
-- [[How to use jQuery widgets as Visto views|How_to_use_jQuery_widgets_as_Visto_views]]
-- [[How to use a view model base class|How_to_use_a_view_model_base_class]] (TypeScript)
-- [[Show and hide loading screen|Show_and_hide_loading_screen]]
-- [[Page Restore|Page Restore]]
-- [[Best practices|Best Practices]]
+- [[How to use jQuery widgets as views|How to use jQuerywidgets as views]]

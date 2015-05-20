@@ -1,8 +1,8 @@
-The framework uses KnockoutJS to support one-way and two-way bindings. Check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information about how to use and bind to observables. 
+The framework uses KnockoutJS for one-way and two-way bindings. Check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information about how to use and bind to observables. 
 
 ## One-time values
 
-A value which is evaluated only when the view is initialized or loaded. 
+A value which is evaluated only once when the view is initialized or loaded. 
 
 Declaration in custom tag: 
 
