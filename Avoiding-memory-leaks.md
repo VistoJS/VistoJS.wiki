@@ -1,6 +1,6 @@
 To avoid memory leaks, follow these recommendations: 
 
-- Release all references and destroy all allocated resources (like JQuery widgets) in the `destroy()` [[event method]] of the view or view model class 
+- Release all references and destroy all allocated resources (like JQuery widgets) in the `destroy()` [[event method|Event Methods]] of the view or view model class 
 - Use the view and view model's `subscribe` method to securely subscribe to Knockout observables. This way the subscription is automatically disposed when the view is destroyed (handled by the framework). 
 
         export class MyViewModel extends visto.ViewModelBase {
