@@ -1,21 +1,25 @@
-JQuery widgets cannot be directly used as views. The simplest way to use them is by initializing them in the view's "code-behind": 
+JQuery widgets cannot be directly used as views. The simplest way to initialize the widgets in the view's "code-behind" class: 
 
-	export class SampleView extends visto.ViewBase {
-		loaded() {
+	export class MySampleView extends visto.ViewBase {
+		onLoaded() {
 			this.getElement("#myDiv").accordion({ heightStyle: "content" }); 
 		}
+		
 		...
 	}
 
-However, if you want to use widgets as views - with two-way bindings and for example in KnockoutJS foreach bindings and with translations - you have to implement a view wrapper around them. The following code shows an example of a view wrapper for the JQuery color picker Spectrum (http://bgrins.github.io/spectrum) (as TypeScript code): 
+However, if you want to use widgets as "native" VistoJS views (for example with two-way bindings, with translations or in KnockoutJS foreach bindings) you have to implement a view wrapper around them. The following code shows an example of a view wrapper for the JQuery Spectrum color picker (http://bgrins.github.io/spectrum). 
 
-views/ColorPicker.html
+The needed view HTML in `ColorPicker.html` is very simple: 
 
 	<input type="text" id="vId_picker" />
 
-The view has two two-way parameters: "color" and "enable". 
+The view will have two [bindable|Bindings] parameters: 
 
-views/ColorPicker.ts (view "code-behind", generates "views/ColorPicker.js")
+	- color (string, two-way): The selected color
+	- enable (boolean, one-way): Value indicating whether the input control is enabled
+
+The view "code-behind" class `ColorPicker.ts` looks as follows: 
 
 	import visto = module("libs/visto");
 	
@@ -49,8 +53,6 @@ views/ColorPicker.ts (view "code-behind", generates "views/ColorPicker.js")
 		}
 	}
 
-The view can now be used as expected: 
+The view can now be instantiated in another view using a [[custom tag|Custom Tags]]: 
 
-	vs-color-picker color="{selectedColor}" />
-
-In the sample color, the variable `selectedColor` is an observable of type `string`. 
+	<vs-color-picker color="{selectedColor}" />

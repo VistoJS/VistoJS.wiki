@@ -1,4 +1,4 @@
-There are a lot of custom bindings in the internet to use with KnockoutJS. Sometimes they do not work because the `init()` method is called before the associated HTML code has not yet been added to the DOM. This is because the Visto JavaScript initializes everything hidden to avoid GUI flickering. An example with this problem is a custom binding which creates an JQuery accordion in the init() method. 
+There are a lot of custom bindings in the internet to use with KnockoutJS. Sometimes they do not work because their `init()` method is called before the associated HTML code has not yet been added to the DOM. This is because the Visto JavaScript initializes everything hidden to avoid GUI flickering. An example with this problem is a custom binding which creates an JQuery accordion in the init() method. 
 
 The original code might look like this: 
 

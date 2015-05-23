@@ -51,9 +51,3 @@ Event methods are automatically called by the framework when a particular event 
 
 - onNavigatedFrom 
     - This method is called after navigating away from the page. 
-
-**Event methods for views extending the `Dialog` class:**
-
-- initializeDialog(options: DialogOptions) 
-    - This method is called to allow the view to change dialog options. 
-    - The method is called after the view has been created and before the dialog is shown. 

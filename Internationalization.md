@@ -1,6 +1,6 @@
 ## Translate HTML elements
 
-To translate a HTML element, simply use the `data-translate` attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the innerHTML of the element to the translated text. 
+To translate an HTML element, simply use the `data-translate` attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the `innerHTML` of the element to the translated text. 
 
 A part of the view `myPackage/views/MySampleView.html`: 
 
@@ -15,6 +15,7 @@ The content of the file `myPackage/languages/en.json`:
 	}
 
 **Methods for implementing multilingual applications:**
+
 - visto.setLanguage(language, availableLanguages = null, updateBindings = true)
 	- Sets the available languages and the current language to a specific value 
 - visto.setUserLanguage(availableLanguages = null, updateBindings = true)
