@@ -2,6 +2,8 @@ Event methods are automatically called by the framework when a particular event 
 
 **Event methods on `ViewBase` and `ViewModel`:**
 
+A view is instantiated using HTML tags or using the `createView()` method. 
+
 - initialize()
     - Called after the view and view model object have been constructed and both objects have been fully loaded. The `initialize()` method of the view "code-behind" class is called before the view model's `initialize()` method. 
     - Use this method instead of the constructor for class initialization because in the constructor, the member variables like `parameters` are not available. 
@@ -19,7 +21,9 @@ Event methods are automatically called by the framework when a particular event 
     - Also see  Avoiding memory leaks 
     - the destroy() method from the view model is called before the view's destroy() method
 
-**Event methods for views extending the `Page` class:** (instantiated using the `navigateTo()` method)
+**Event methods for views extending the `Page` class:** 
+
+A page is instantiated using the `navigateTo()` method. 
 
 - onNavigatedTo(type) 
     - This method is called after navigating to the page (after calling initialize() and loaded() methods) 
@@ -52,7 +56,9 @@ Event methods are automatically called by the framework when a particular event 
 - onNavigatedFrom 
     - This method is called after navigating away from the page. 
 
-**Event methods for views extending the `Dialog` class:** (instantiated using the `showDialog()` method)
+**Event methods for views extending the `Dialog` class:** 
+
+A dialog is instantiated using the `showDialog()` method. 
 
 - onShown()
 - onClosed()
