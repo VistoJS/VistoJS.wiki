@@ -16,9 +16,5 @@ It is possible to change the look of the loading screen. This can be done by rep
 The default implementation: 
 
 	visto.createLoadingElement = function () {
-	    var element = $(document.createElement("div"));
-	    element.addClass("ui-widget-overlay ui-front");
-	    element.html("<div style='text-align: center; color: white'>" +
-	        "<img src='Content/Images/loading.gif' style='border: 0; margin-top: 150px' /></div>");
-	    return element;
+	    return $("<div class=\"loading-screen\"><img src=\"Content/Images/loading.gif\" class=\"loading-screen-image\" alt=\"Loading...\" /></div>");
 	};
