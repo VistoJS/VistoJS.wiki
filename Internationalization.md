@@ -4,14 +4,12 @@ To translate an HTML element, simply use the `data-translate` attribute on the e
 
 A part of the view `myPackage/views/MySampleView.html`: 
 
-	<li>
-		<a data-bind="click: openLink" data-translate="linkSample" ref="#"></a>
-	</li>
+	<span data-translate="myText"></span>
 
 The content of the file `myPackage/languages/en.json`: 
 
 	{
-		"linkSample": "Sample text in English", 
+		"myText": "Sample text in English", 
 	}
 
 **Methods for implementing multilingual applications:**
