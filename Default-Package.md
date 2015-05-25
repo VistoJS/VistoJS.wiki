@@ -7,3 +7,5 @@ The default package is called `app`. The default package can be changed in the o
         defaultPackage: "myPackage",
         supportedLanguages: ["en", "de"]
     });
+
+See also [[package|Packages]]. 
