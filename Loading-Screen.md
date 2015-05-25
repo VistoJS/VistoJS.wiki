@@ -11,7 +11,7 @@ It is important to always call `hideLoading()` for each `showLoading()` call.
 
 ## Change the look of the loading screen
 
-It is possible to change the look of the loading screen. This can be done by replacing the createLoadingElement method of the Visto object. Simply replace the method in the app.js file before calling navigateTo or restorePages. 
+It is possible to change the look of the loading screen. This can be done by replacing the `createLoadingElement()` method of the Visto object. Simply replace the method in the `app.ts` file before calling `visto.initialize()`. 
 
 The default implementation: 
 
