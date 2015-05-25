@@ -13,4 +13,4 @@ A package bundles multiple views and other code into a redistributable and close
         	}
         }
 
-- If loading translated strings by code, use the view or view model's `getString()` method or use the same "module" approach as for creating views (check out the [[internationalization|Internationalization]] page). 
+- When loading translated strings by code, use the view or view model's `getString()` method or use the same "module" approach as for creating views (check out the [[internationalization|Internationalization]] page). 
