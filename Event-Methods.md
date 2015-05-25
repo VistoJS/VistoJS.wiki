@@ -51,3 +51,8 @@ Event methods are automatically called by the framework when a particular event 
 
 - onNavigatedFrom 
     - This method is called after navigating away from the page. 
+
+**Event methods for views extending the `Dialog` class:** (instantiated using the `showDialog()` method)
+
+- onShown()
+- onClosed()
