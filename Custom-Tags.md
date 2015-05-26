@@ -2,7 +2,7 @@ To load another view, you can use the custom tags provided by the framework:
 
     <vs-my-view package="myPackage" path="myPath" label="MyLabel" value="{myValue}" />
 
-The tag name represents the name of the view, written using dashes instead of camel case. The framework translates this tag to the following code: 
+The tag name represents the name of the view, written using dashes instead of the camel case syntax. The framework translates this tag to the following code: 
 
     <div data-bind="{ name = 'myPackage:myPath/myView', label = 'MyLabel', value = myValue }" />
     
@@ -14,7 +14,7 @@ Because the `label` attribute contains a computed value, its content is translat
 
     <div data-bind="{ label = ko.computed(function () { return firstName() + ' ' lastName(); }), ... }" />
     
-The children of custom tags are automatically converted to complex parameters. Assuming we have the following tag: 
+The children of custom tags are automatically converted to complex parameters. Have a look at the following tag: 
 
     <vs-tab-control package="common">
         <my-object x="Foo" y="Bar" />
@@ -24,7 +24,7 @@ The children of custom tags are automatically converted to complex parameters. A
         </my-collection>
     </vs-tab-control>
 
-Each direct child of a custom tag represents a parameter key. If the child has children then they get converted to an array of objects. The tabs can now be read using the `getObject()` method: 
+Each direct child of a custom tag represents a parameter key. If the child has children then they get converted to an array of objects. In our sample, the tabs can now be read using the `getObject()` method: 
 
     var myObject = this.parameters.getObject<any>("myObject");
     var myCollection = this.parameters.getObject<any>("myCollection");

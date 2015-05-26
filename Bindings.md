@@ -13,12 +13,12 @@ Access the value in the view model:
     label: string; 
 
     initialize() {
-        this.label = this.parameters.getValue("label", "myDefaultValue");
+        this.label = this.parameters.getString("label", "myDefaultValue");
     }
 
 ## One-way bindings
 
-The value of provided by a one-way binding can be updated by the view's client and the view is notified of the change. 
+The value provided by a one-way binding can be updated by the view's client and the view is notified of the change. 
 
 Declaration in custom tag where `myLabel` must be an observable defined on the view's view model: 
 
@@ -29,8 +29,8 @@ Access the value in the view model and register for change event:
     label: KnockoutObservable<string>;
 
     initialize() {
-        this.label = this.parameters.getObservable("label", "myDefaultValue");
-        this.subscribe(label, () => {
+        this.label = this.parameters.getObservableString("label", "myDefaultValue");
+        this.subscribe(this.label, () => {
             // TODO: Handle label value change
         });
     }
@@ -44,7 +44,7 @@ A two-way binding is declared and accessed in the same as a one-way binding. The
     label: KnockoutObservable<string>;
     
     initialize() {
-        this.label = this.parameters.getObservable("label", "myDefaultValue");
+        this.label = this.parameters.getObservableString("label", "myDefaultValue");
 
         ...        
         this.label("newValue"); // Write value back

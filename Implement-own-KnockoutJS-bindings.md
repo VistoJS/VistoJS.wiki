@@ -4,7 +4,7 @@ The original code might look like this:
 
     ko.bindingHandlers.myCustomBinding = {
         init: function (element, valueAccessor) {
-            /* your code here */
+            // TODO: Add your code here
         }
     };
     
@@ -12,9 +12,10 @@ To run the code when the HTML is visible it is possible to register a callback m
 
     ko.bindingHandlers.myCustomBinding = {
         init: function (element, valueAccessor) {
-            /* called before the element is added to the DOM  */
+            // TODO: This code is called before the element is added to the DOM
+            
             visto.addInitializer(function () {
-                /* called after the element has been added to the DOM  */
+                // TODO: This code is called after the element has been added to the DOM
             });
         }
     };
