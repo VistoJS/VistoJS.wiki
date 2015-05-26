@@ -36,7 +36,7 @@ If you need access to the view's view model, you can extend `VistoView` and spec
 - viewId 
     - ID of the view (vId) 
 - parameters 
-    - Used to access the view's parameters (see [[parameters|Parameters]])
+    - Used to access the view's parameters (see [[view parameters|View Parameters]])
 - viewModel (only available when extending `VistoView` with a view model type)
     - Reference to the associated  view model
 - dialog 
