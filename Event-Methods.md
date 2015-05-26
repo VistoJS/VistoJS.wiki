@@ -1,6 +1,6 @@
 Event methods are automatically called by the framework when a particular event happens on a view. Some event methods can be implemented on the view and view models, others are only available when the view is used as page or dialog. 
 
-**Event methods on `ViewBase` and `ViewModel`:**
+**Event methods for views which extend the `View<TViewModel>`, `ViewBase` and `ViewModel` classes:**
 
 A view is instantiated using HTML tags or using the `createView()` method. 
 
@@ -21,7 +21,7 @@ A view is instantiated using HTML tags or using the `createView()` method.
     - Also see  Avoiding memory leaks 
     - the destroy() method from the view model is called before the view's destroy() method
 
-**Event methods for views extending the `Page` class:** 
+**Event methods for views which extend the `Page<TViewModel>` and `PageBase` classes:** 
 
 A page is instantiated using the `navigateTo()` method. 
 
@@ -56,7 +56,7 @@ A page is instantiated using the `navigateTo()` method.
 - onNavigatedFrom 
     - This method is called after navigating away from the page. 
 
-**Event methods for views extending the `Dialog` class:** 
+**Event methods for views which extend the `Dialog<TViewModel>` and `DialogBase` classes:** 
 
 A dialog is instantiated using the `showDialog()` method. 
 
