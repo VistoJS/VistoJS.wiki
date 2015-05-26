@@ -22,4 +22,4 @@
 - [[Page Restore|Page Restore]]: Shows how to enable page restore to rebuild the application state from an URL
 - [[Avoiding memory leaks|Avoiding memory leaks]]: Shows some techniques to avoid memory leaks
 - [[Implement own KnockoutJS bindings|Implement own KnockoutJS bindings]]: Explains how to implement custom knockout bindings
-- [[How to use jQuery widgets as views|How to use jQuery widgets as views]]
+- [[jQuery widgets as views]]
