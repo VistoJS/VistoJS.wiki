@@ -14,7 +14,7 @@ The needed view HTML in `ColorPicker.html` is very simple:
 
 	<input type="text" id="vId_picker" />
 
-The view will have two [bindable|Bindings] parameters: 
+The view will have two [[bindable|Bindings]] parameters: 
 
 	- color (string, two-way): The selected color
 	- enable (boolean, one-way): Value indicating whether the input control is enabled
