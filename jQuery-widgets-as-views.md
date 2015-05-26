@@ -10,7 +10,7 @@ JQuery widgets cannot be directly used as views. The simplest way to initialize 
 
 However, if you want to use widgets as "native" VistoJS views (for example with two-way bindings, with translations or in KnockoutJS foreach bindings) you have to implement a view wrapper around them. The following code shows an example of a view wrapper for the JQuery Spectrum color picker (http://bgrins.github.io/spectrum). 
 
-The needed [[view HTML]] in `ColorPicker.html` is very simple: 
+The needed [[view HTML]] `ColorPicker.html` is very simple: 
 
 	<input type="text" id="vId_picker" />
 
