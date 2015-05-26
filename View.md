@@ -1,3 +1,5 @@
+Base classes: `View<TViewModel>`, `ViewBase`, `Page<TViewModel>`, `PageBase`, `Dialog<TViewModel>`, `DialogBase`
+
 The view "code-behind" class is used for code which directly interacts with the HTML DOM. In contrast to the view model, the view "code-behind" class should contain the methods which are highly coupled to the HTML DOM. Use this class to directly interact with HTML elements, for example to instantiate JQuery widgets, update element sizes, etc. 
 
 ## The view class
