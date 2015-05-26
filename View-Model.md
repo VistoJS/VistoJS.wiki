@@ -1,3 +1,5 @@
+Base classes: `ViewModel`
+
 Each view can only have one view model class. The view model class is an abstract representation of the view and contains observable variables and methods. These variables and methods are bound to the view's HTML code using bindings so that the UI is automatically updated. The view model should only contain business logic and no UI logic. All UI logic should be implemented using either bindings or in the [[view "code-behind"|View]] class. 
 
 ## The view model class
