@@ -1,4 +1,4 @@
-JQuery widgets cannot be directly used as views. The simplest way to initialize the widgets in the view's "code-behind" class: 
+JQuery widgets cannot be directly used as views. The simplest way to initialize widgets in the view's "code-behind" class: 
 
 	export class MySampleView extends visto.ViewBase {
 		onLoaded() {
