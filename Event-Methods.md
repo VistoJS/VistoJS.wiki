@@ -26,10 +26,10 @@ A view is instantiated using HTML tags or using the `createView()` method.
 A page is instantiated using the `navigateTo()` method. 
 
 - onNavigatedTo(type) 
-    - This method is called after navigating to the page (after calling initialize() and loaded() methods) 
+    - Called after navigating to the page (after calling initialize() and loaded() methods) 
     - The parameter type = "back" | "forward", specifies the navigation direction
 - onNavigatingFrom(type, completed) 
-    - This method is called before navigating from the page. Using the completed callback it is possible to asynchronously cancel the navigation from the page. 
+    - Called before navigating from the page. Using the completed callback it is possible to asynchronously cancel the navigation from the page. 
     - The completed callback MUST always be called with either true (navigate) or false (cancel navigation) as parameter 
     - Using this completed callback it is possible to do asynchronous operations in the onNavigatingFrom method 
     - Sample implementation: 
@@ -54,11 +54,13 @@ A page is instantiated using the `navigateTo()` method.
             }
 
 - onNavigatedFrom 
-    - This method is called after navigating away from the page. 
+    - Called after navigating away from the page. 
 
 **Event methods `Dialog<TViewModel>` and `DialogBase` extending classes:** 
 
 A dialog is instantiated using the `showDialog()` method. 
 
 - onShown()
+    - Called after the dialog is fully visible to the user (after all animations, etc.).
 - onClosed()
+    - Called after the dialog has been closed. 
