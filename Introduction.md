@@ -92,7 +92,10 @@ To load the `SampleView` as the entry page, use the following initialization cod
     
     import visto = require("libs/visto");
     
-    visto.initialize("myPackage:MainPage", ["en", "de"]);
+    visto.initialize(<visto.IVistoOptions>{
+        defaultView: "myPackage:MainPage",
+        supportedLanguages: ["en", "de"]
+    });
 
 ### Internationalization
 
