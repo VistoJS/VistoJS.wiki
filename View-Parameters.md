@@ -8,7 +8,7 @@ The parameters can be set using attributes on [[custom tags]]. These attributes 
 
    <vs-my-view my-parameter="myValue" />
 
-Methods on the `Parameters` class: 
+**Methods on the `Parameters` class:**
 
 - getString()/getObservableString()
 - TODO
