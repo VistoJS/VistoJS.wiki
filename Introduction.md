@@ -21,19 +21,20 @@ The following chapters show how the view `SampleView` has been developed.
 First, let's have a look at the view's HTML declaration which can be found in the file **views/SampleView.html**: 
 
     <div>
-        <# -- Bindings to view model -->
-        <div>Firstname: <span data-bind="firstName"></span></div>
-        <div>Lastname: <span data-bind="lastName"></span></div>
+        <!-- Bindings to view model -->
+        <div>Firstname: <span vs-bind="firstName"></span></div>
+        <div>Lastname: <span vs-bind="lastName"></span></div>
         
-        <# -- Load other view (passing const value and observable as parameters) -->
+        <!-- Load other view (passing const value and observable as parameters) -->
         <vs-other-view initial-count="5" last-name="{lastName}" />
         
-        <# -- Define HTML element with ID
-        (vId is automatically replaced by the view instance ID) -->
-        <div id="vId_myDiv"></div>
+        <!-- Define HTML element with ID -->
+        <div vs-id="myDiv"></div>
     </div>
 
-As you can see in the HTML code, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. Also check out [[view HTML|View HTML]] for more information. 
+As you can see in the HTML code, it is possible to bind variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. The `vs-bind` attribute is the same attribute as the `data-bind` attribute known from KnockoutJS; just renamed to match the framework's naming style.
+
+Check out [[view HTML|View HTML]] for more information. 
 
 ### View Model
 All bindable variables (a.k.a KnockoutJS observables) are declared and instantiated in the view model. Following the view model **viewModels/SampleViewModel.ts**: 
@@ -70,7 +71,7 @@ If needed, it is possible to implement a "code-behind" class for the view. In ou
             var vm = this.viewModel; 
             
             // get child element
-            var myDiv = this.getElement("myDiv");
+            var element = this.getViewElement("myDiv");
         }
     }
 
@@ -99,8 +100,8 @@ To load the `SampleView` as the entry page, use the following initialization cod
 
 ### Internationalization
 
-The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the **data-translate** attribute. The attributes define a key which is looked up in a language JSON file. These langauge files can be found in the "languages" directory of view's package: 
+The Visto JavaScript Library supports the implementation of multilingual applications. To translate an element you can simply use the `vs-translate` attribute. The attributes define a key which is looked up in a language JSON file. These langauge files can be found in the "languages" directory of view's package: 
 
-    <div data-translate="labelSample"></div>
+    <div vs-translate="labelSample"></div>
 
 Because the mechanism internally uses KnockoutJS observables, the language can be changed and the whole user interface is immediately updated. Additionally, it is possible to programmatically read language strings. Check out the [[internationalization|Internationalization]] page for more information.

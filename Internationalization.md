@@ -1,8 +1,8 @@
-To translate an HTML element, simply use the `data-translate` attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the `innerHTML` of the element to the translated text. 
+To translate an HTML element, simply use the `vs-translate` (or `data-translate`) attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the `innerHTML` of the element to the translated text. 
 
 A part of the view `myPackage/views/MySampleView.html`: 
 
-	<span data-translate="myText"></span>
+	<span vs-translate="myText"></span>
 
 The content of the file `myPackage/languages/en.json`: 
 
@@ -53,7 +53,7 @@ The second parameter `package` is required to inform the method from which [[pac
 
 Sometimes you need to translate values of a binding which is defined in HTML. One example is the "optionsCaption" property for the "options" binding, which shows a combobox caption. The following HTML code shows how to translate the property: 
 
-	<select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
+	<select vs-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
 
 Note: `$root` is the current view model and `getString()` returns a string from the same package as the view model. 
 

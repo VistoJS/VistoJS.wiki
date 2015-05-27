@@ -12,7 +12,7 @@ If no package attribute is defined, then the same package as the parent view is 
     
 Because the `label` attribute contains a computed value, its content is translated to a KnockoutJS computable:
 
-    <div data-bind="{ label = ko.computed(function () { return firstName() + ' ' lastName(); }), ... }" />
+    <div vs-bind="{ label = ko.computed(function () { return firstName() + ' ' lastName(); }), ... }" />
     
 The children of custom tags are automatically converted to complex parameters. Have a look at the following tag: 
 
@@ -40,3 +40,14 @@ When the parameters also support one-way or two-way bindings (e.g. when passed v
     
     var myObject = this.parameters.getObservableObject<any>("myObject");
     var myCollection = this.parameters.getObservableArray<any>("myCollection");
+
+## Custom attributes
+
+The framework knows the following attributes: 
+
+- `vs-bind` (same as `data-bind`)
+    - Used to define a KnockoutJS binding, check out the [library's documentation](http://knockoutjs.com/documentation/introduction.html) for more information. 
+- `vs-translate` (same as `data-translate`)
+    - Sets the inner HTML of the element to the translated string from the current package. 
+- `vs-id`: 
+    - Gets converted to an `id` attribute which is globally unique. See [[view HTML]] for more information. 

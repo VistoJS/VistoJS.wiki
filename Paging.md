@@ -2,8 +2,7 @@ The framework provides paging methods to implement a stack-based paging model li
 
 **Methods:**
 
-- visto.navigateTo(fullViewName, parameters, completed) 
-- visto.navigateTo(package, viewName, parameters, completed) 
+- visto.navigateTo() 
     - Navigates to another page. 
     - The `fullViewName` parameter is of the form `myViewName` or `myPackageName:myViewName`. If no [[package|Package]] is specified, the view is looked up in the [[default package|Default Package]]. To reference views in the same package, you should use the imported package as first parameter: 
 
@@ -13,10 +12,7 @@ The framework provides paging methods to implement a stack-based paging model li
             visto.navigateTo(package, "myViewName", ...);
 
     - The method uses the body element as the navigation container. 
-- $(...).navigateTo(...) 
-    - Same as visto.navigateTo but using the selected DOM element as navigation frame. 
-- visto.navigateBack(completed) 
+- visto.navigateBack() 
     - Navigate to the previous page (in the global page stack)
-- visto.navigateHome(completed) 
+- visto.navigateHome() 
     - Navigate to the first page (in the global page stack)
-

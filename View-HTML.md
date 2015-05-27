@@ -1,5 +1,13 @@
 Each view must have a view HTML file which can be found in the `views` directory with a filename composed of the view name and the extension `.html`. This HTML defines the appearance of the view and contains bindings to the view's [[view model|View Model]]. 
 
-## HTML element IDs
+## Support for multiple view instances
 
-Because a view's HTML can be instantiated multiple times, all element IDs in the HTML should start with `vId_` which is replaced by a unique view ID for each view instance. Use the method `getElement()` of the view "code-behind" class to get the HTML DOM object (returns a jQuery object). Check out the [[view|View]] page for more information on how to use element IDs. 
+To avoid problems with multiple view instances you should never select an element by ID. To access a specific element, add a `vs-id` attribute and use the `getViewElement()` method to get the element: 
+
+    <div>
+    	<div vs-id="myDiv"></div>
+    </div>
+
+To load the element in the view "code-behind" class, use the `getViewELement()` method: 
+
+    var element = this.getViewELement("myDiv");
