@@ -1,4 +1,6 @@
-A package bundles multiple views and other code into a redistributable and closed unit. Each package may have its own "views", "viewModels" and "languages" directories. Each directory in the "Scripts" directory is a package (except the "libs" directory). The "app" package is the [[default package|Default Package]] and everything (e.g. views, language strings) which is loaded with no package identifier is loaded from the default package. When views or resources are declared in HTML (e.g. with [[custom tags]] or the `vs-translate` attribute), then they looked up in the same package as the enclosing/parent view. 
+A package bundles multiple views and other code into a redistributable and closed unit. Each package may have its own "views", "viewModels" and "languages" directories. Each directory in the "Scripts" directory is a package (except the "libs" directory). 
+
+The "app" package is the [[default package|Default Package]] and everything (e.g. views, language strings) which is loaded with no package identifier is loaded from the default package. When views or resources are declared in HTML (e.g. with [[custom tags]] or the `vs-translate` attribute), then they looked up in the same package as the enclosing/parent view. 
 
 **Package best practices:**
 
