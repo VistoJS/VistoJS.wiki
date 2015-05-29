@@ -24,7 +24,7 @@ The children of custom tags are automatically converted to complex [[parameters|
         </my-collection>
     </vs-tab-control>
 
-Each direct child of a custom tag represents a parameter key. If the child has children then they get converted to an array of objects. In our sample, the tabs can now be read using the `getObject()` method: 
+Each direct child of a custom tag represents a parameter key. If the child has children then they get converted to an array of objects. The parameters can be accessed in the view or view model class: 
 
     var myObject = this.parameters.getObject<any>("myObject");
     var myCollection = this.parameters.getObject<any>("myCollection");
