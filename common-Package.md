@@ -1,0 +1,1 @@
+The "common" [[package]] provides some useful views and controls like predefined dialogs or a language selector. Most methods and views require the [Bootstrap](http://getbootstrap.com) UI framework. 
