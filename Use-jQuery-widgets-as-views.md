@@ -1,4 +1,4 @@
-JQuery widgets cannot be directly used as views. The simplest way to initialize widgets in the [[view's "code-behind"|view]] class: 
+The simplest way to initialize and use jQuery widgets is in the [[view's "code-behind"|view]] class: 
 
 	export class MySampleView extends visto.ViewBase {
 		onLoaded() {
@@ -12,7 +12,7 @@ However, if you want to use widgets as "native" VistoJS views (for example with 
 
 The needed [[view HTML]] `ColorPicker.html` is very simple: 
 
-	<input type="text" id="vId_picker" />
+	<input type="text" vs-id="picker" />
 
 The view will have two [[bindable|Bindings]] parameters: 
 
@@ -42,7 +42,7 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 		}
 	
 		onLoaded() {
-			(<any>this.getElement("#picker")).spectrum({
+			(<any>this.getViewElement("picker")).spectrum({
 				showInput: true,
 				showButtons: false,
 				showInitial: true,
