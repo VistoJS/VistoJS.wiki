@@ -61,7 +61,9 @@ Note: `$root` is the current view model and `getString()` returns a string from 
 
 Use the following code to get notified when the language changed: 
 
-import visto = require("libs/visto");
+    import visto = require("libs/visto");
+
+    ...
 
 	initialize() {
 		this.subscribe(visto.language, () => {
