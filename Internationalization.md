@@ -1,4 +1,4 @@
-To translate an HTML element, simply use the `vs-translate` (or `data-translate`) attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the `innerHTML` of the element to the translated text. 
+To translate an HTML element, simply use the `vs-translate` (or `data-translate`) attribute on the element. The framework will automatically look up the specified key in the language file of the view's package and the current language and set the `innerHTML` of the element. 
 
 A part of the view `myPackage/views/MySampleView.html`: 
 
