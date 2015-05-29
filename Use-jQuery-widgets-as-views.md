@@ -17,7 +17,7 @@ The needed [[view HTML]] `ColorPicker.html` is very simple:
 The view will have two [[bindable|Bindings]] parameters: 
 
 - **color** (string, two-way): The selected color
-- **enable** (boolean, one-way-to-target): Value indicating whether the input control is enabled
+- **enable** (boolean, one-way-to-target): Value indicating whether the input control is enabled or disabled
 
 The view "code-behind" class `ColorPicker.ts` looks as follows: 
 
