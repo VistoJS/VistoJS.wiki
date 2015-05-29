@@ -15,7 +15,7 @@
 - [[Internationalization|Internationalization]]: Shows how to translate the GUI in multiple languages
 - [[Loading screen|Loading Screen]]
 - [[Best practices|Best Practices]]
-- [[common Package]]
+- [[common Package]]: Some information about the optional "common" package
 
 **Advanced topics:**
 - [[Page Restore|Page Restore]]: Shows how to enable page restore to rebuild the application state from an URL
