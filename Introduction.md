@@ -27,7 +27,7 @@ The entry page of an application is the `index.html` page. This page loads all r
         supportedLanguages: ["en", "de"]
     });
     
-The next step is to load the home page. To avoid hiding the loading screen before all views have been loaded, we initialize the frame in the `onLoading()` method of the start view. The following code shows how to initialize the default frame and navigate to the first page. In our case it is the `SamplePage` page which is located in the [[package]] `myPackage`: 
+The next step is to load the home page. To avoid hiding the loading screen before the page has been loaded, we initialize the frame in the `onLoading()` method of the start view. The following code shows how to initialize the default frame and navigate to the first page. In our case it is the `SamplePage` page which is located in the [[package]] `myPackage`: 
 
     onLoading() {
         var frame = this.getViewElement("frame"); 
