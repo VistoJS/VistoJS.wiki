@@ -20,4 +20,4 @@ To run the code when the HTML is visible it is possible to register a callback m
         }
     };
 
-**Important:** Use the `addInitializer()` method only in KnockoutJS binding `init()` methods.
+**Important:** Use the `addInitializer()` method only in the KnockoutJS binding's `init()` method.
