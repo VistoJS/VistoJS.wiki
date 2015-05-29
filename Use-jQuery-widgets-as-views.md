@@ -36,7 +36,7 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 			});
 	
 			this.subscribe(this.enable, newEnable => {
-                                var enable = newEnable ? "enable" : "disable";
+                var enable = newEnable ? "enable" : "disable";
 				(<any>this.getElement("#picker")).spectrum(enable);
 			});
 		}
