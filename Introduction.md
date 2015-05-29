@@ -27,11 +27,11 @@ The entry page of an application is the `index.html` page. This page loads all r
         supportedLanguages: ["en", "de"]
     });
     
-When the `MainView` is loaded, the `onLoaded()` method is called by the framework. In this method, we initialize the default frame and navigate to the first page `SamplePage` which is located in the [[package]] `myPackage`: 
+The next step is to load the home page. To avoid hiding the loading screen before all views have been loaded, we initialize the frame in the `onLoading()` method of the start view. The following code shows how to initialize the default frame and navigate to the first page. In our case it is the `SamplePage` page which is located in the [[package]] `myPackage`: 
 
-    onLoaded() {
+    onLoading() {
         var frame = this.getViewElement("frame"); 
-        visto.initializeDefaultFrame(frame, "myPackage:SamplePage");
+        return visto.initializeDefaultFrame(frame, "myPackage:SamplePage");
     }
     
 The following chapters show how the page `SamplePage` is implemented. 
