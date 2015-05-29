@@ -1,4 +1,4 @@
-Each view must have a view HTML file which can be found in the `views` directory with a filename composed of the view name and the extension `.html`. This HTML defines the appearance of the view and contains bindings to the view's [[view model|View Model]]. 
+Each view must have a view HTML file which can be found in the `views` directory. The filename is composed of the view name and the extension `.html`. The HTML markup defines the appearance of the view and contains bindings to the view's [[view model|View Model]]. 
 
 ## Support for multiple view instances
 
