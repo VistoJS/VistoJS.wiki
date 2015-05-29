@@ -36,7 +36,7 @@ The object in the `myCollection` variable now has the following structure:
         { a = "Bar", b = "Bar" },
     ]
 
-When the parameters also support one-way or two-way bindings (e.g. when passed via observables), then they should be read this way: 
+When the parameters also support one-way or two-way [[bindings]] (e.g. when passed via observables), then they should be read this way: 
     
     var myObject = this.parameters.getObservableObject<any>("myObject");
     var myCollection = this.parameters.getObservableArray<any>("myCollection");
