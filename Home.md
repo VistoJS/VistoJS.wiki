@@ -18,7 +18,7 @@
 - [[common Package]]: Some information about the optional "common" package. 
 
 **Advanced topics:**
-- [[Page Restore|Page Restore]]: Shows how to enable page restore to rebuild the application state from an URL. 
+- [[Page Restore|Page Restore]]: Enable page restore to rebuild the application state from an URL. 
 - [[Avoiding memory leaks|Avoiding memory leaks]]: Shows some techniques to avoid memory leaks. 
-- [[Implement own KnockoutJS bindings|Implement own KnockoutJS bindings]]: Explains how to implement custom knockout bindings. 
+- [[Implement own KnockoutJS bindings|Implement own KnockoutJS bindings]]: Explains how to implement custom KnockoutJS bindings. 
 - [[Use jQuery widgets as views]]: Shows how to enable bindings for a jQuery widget. 
