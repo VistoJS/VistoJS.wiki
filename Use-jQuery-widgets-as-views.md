@@ -17,7 +17,7 @@ The needed [[view HTML]] `ColorPicker.html` is very simple:
 The view will have two [[bindable|Bindings]] parameters: 
 
 - color (string, two-way): The selected color
-- enable (boolean, one-way): Value indicating whether the input control is enabled
+- enable (boolean, one-way-to-target): Value indicating whether the input control is enabled
 
 The view "code-behind" class `ColorPicker.ts` looks as follows: 
 
@@ -36,8 +36,7 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 			});
 	
 			this.subscribe(this.enable, enable => {
-				(<any>this.getElement("#picker")).
-					spectrum(enable ? "enable" : "disable");
+				(<any>this.getElement("#picker")).spectrum(enable ? "enable" : "disable");
 			});
 		}
 	
@@ -55,4 +54,4 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 
 The view can now be instantiated in another view using a [[custom tag|Custom Tags]]: 
 
-	<vs-color-picker color="{selectedColor}" />
+	<vs-color-picker color="{selectedColor}" enable="false" />
