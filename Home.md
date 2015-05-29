@@ -13,9 +13,9 @@
 - [[Dialogs|Dialogs]]: Explains how to show views as dialogs
 - [[Package|Package]]: Some information about packages and how you should implement them
 - [[Internationalization|Internationalization]]: Shows how to translate the GUI in multiple languages
-- [[Loading screen|Loading Screen]]
-- [[Best practices|Best Practices]]
-- [[common Package]]: Some information about the optional "common" package
+- [[Loading screen|Loading Screen]]: Shows how to show and hide the default loading screen.
+- [[Best practices|Best Practices]]: Lists some best practices to avoid common pitfalls. 
+- [[common Package]]: Some information about the optional "common" package. 
 
 **Advanced topics:**
 - [[Page Restore|Page Restore]]: Shows how to enable page restore to rebuild the application state from an URL
