@@ -1,5 +1,3 @@
-**Tutorials:**
-
 - [[Introduction|Introduction]]: An introduction to the Visto JavaScript Library with some sample code
 
 **View components:**
