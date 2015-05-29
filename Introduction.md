@@ -3,7 +3,7 @@ This introduction explains the framework using an imaginary sample application. 
 - **index.html:** The entry page which loads the rest of the application
 - **Scripts**
     - **app.ts:** The application entry TypeScript file where the application is initialized.  
-    - **libs:** The directory containing the Visto JavaScript Library, KnockoutJS, JQuery and other libraries. 
+    - **libs:** The directory containing the Visto JavaScript Framework, KnockoutJS, JQuery and other libraries. 
     - **app:** The application's default package. 
         - **views**: 
             - **MainView.html**: The HTML code of start view. 
