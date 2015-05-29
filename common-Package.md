@@ -4,4 +4,4 @@ To use the package's methods, import the `main` module:
 
     import common = require("common/main");
     
-    common.alert(...);
+    common.alert("MyTitle", "MyDescription");
