@@ -1,6 +1,6 @@
 The framework uses KnockoutJS for one-way and two-way bindings. Check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information about how to use and bind to observables. 
 
-## One-time-to-target values
+## One-time-to-target binding
 
 A value which is evaluated only once when the view is initialized or loaded. 
 
@@ -16,7 +16,7 @@ Access the value in the view model:
         this.label = this.parameters.getString("label", "myDefaultValue");
     }
 
-## One-way-to-target bindings
+## One-way-to-target binding
 
 In a one-way-to-target binding, the value flows from the source to the target which means that the view can react to changes from outside. 
 
@@ -35,7 +35,7 @@ Access the value in the view model and register for change event:
         });
     }
 
-## One-way-to-source bindings
+## One-way-to-source binding
 
 In a one-way-to-source binding, the value flows from the target to the source which means that the view writes values back to the client. 
 
@@ -49,6 +49,6 @@ In a one-way-to-source binding, the value flows from the target to the source wh
     }
 
 
-## Two-way bindings
+## Two-way binding
 
 A two-way binding is the combination of a one-way-to-target and a one-way-to-source binding. 
