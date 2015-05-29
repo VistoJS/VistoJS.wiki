@@ -5,7 +5,7 @@
 - [[View HTML|View HTML]]: Explanation of the HTML part of a view. 
 - [[View|View]] "code-behind": Explanation of the view "code-behind" class. 
 - [[View model|View Model]]: Explanation how to implement the view model class. 
-- [[Event methods|Event Methods]]: Lists the available view and view model event methods like `onLoaded()` or `onNavigatedTo()`. 
+- [[Event methods|Event Methods]]: Lists the event methods like `onLoaded()` or `onNavigatedTo()`. 
 
 **Topics:**
 
