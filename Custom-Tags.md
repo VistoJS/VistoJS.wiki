@@ -14,7 +14,7 @@ Because the `label` attribute contains a computed value, its content is translat
 
     <div data-bind="{ label = ko.computed(function () { return firstName() + ' ' lastName(); }), ... }" />
     
-The children of custom tags are automatically converted to complex parameters. Have a look at the following tag: 
+The children of custom tags are automatically converted to complex [[parameters|View Parameters]. Have a look at the following tag: 
 
     <vs-tab-control package="common">
         <my-object x="Foo" y="Bar" />
