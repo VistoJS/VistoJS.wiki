@@ -7,7 +7,7 @@ The Visto framework provides the ability to show a loading screen for operations
 		visto.hideLoadingScreen();
 	}, 10000);
 	
-It is important to always call `hideLoadingScreen()` for each `showLoadingScreen()` call. 
+It is important to always call `hideLoadingScreen()` for each `showLoadingScreen()` call because the framework internally uses a counter to correctly handle parallel operations. 
 
 ## Change the look of the loading screen
 
