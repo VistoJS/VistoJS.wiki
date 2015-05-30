@@ -1,4 +1,4 @@
-The Visto framework provides the ability to show a loading screen. This loading screen can be shown during operations which take a long time: 
+The Visto framework provides the ability to show a loading screen for operations which take a long time: 
 
 	import visto = require("libs/visto");
 
