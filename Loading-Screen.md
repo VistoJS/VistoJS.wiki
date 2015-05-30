@@ -11,10 +11,4 @@ It is important to always call `hideLoadingScreen()` for each `showLoadingScreen
 
 ## Change the look of the loading screen
 
-It is possible to change the look of the loading screen. This can be done by replacing the `createLoadingElement()` method of the Visto object. Simply replace the method in the `app.ts` file before calling `visto.initialize()`. 
-
-The default implementation: 
-
-	visto.createLoadingElement = function () {
-	    return $("<div class=\"loading-screen\"><img src=\"Content/Images/loading.gif\" class=\"loading-screen-image\" alt=\"Loading...\" /></div>");
-	};
+TODO
