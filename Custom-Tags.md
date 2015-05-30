@@ -46,7 +46,7 @@ When the parameters also support one-way or two-way [[bindings]] (e.g. when pass
 The framework knows the following attributes: 
 
 - `vs-bind` (same as `data-bind`)
-    - Used to define a KnockoutJS binding, check out the [library's documentation](http://knockoutjs.com/documentation/introduction.html) for more information. 
+    - Used to define a KnockoutJS binding, check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information. 
 - `vs-translate` (same as `data-translate`)
     - Sets the inner HTML of the element to the translated string from the current package. 
 - `vs-id`: 
