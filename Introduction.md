@@ -18,7 +18,7 @@ This introduction explains the framework using an imaginary sample application. 
 
 ### Framework initialization
 
-The entry page of an application is the `index.html` page. This page loads all required JavaScript and CSS dependencies. One of them is the RequireJS library which automatically executes the module `app.ts`. In the `app.ts` script, the Visto JavaScript Framework is initialized which then renders the specified start view `MainView` into the page's body: 
+The `index.html` HTML file is the entry page of the VistoJS application. This page loads all required JavaScript and CSS dependencies. One of them is the RequireJS library which automatically executes the code in `app.ts`. In the `app.ts` script, the Visto JavaScript Framework is initialized which then renders the specified start view - in our case the `MainView` view - into the page's body: 
 
     import visto = require("libs/visto");
 
@@ -27,7 +27,7 @@ The entry page of an application is the `index.html` page. This page loads all r
         supportedLanguages: ["en", "de"]
     });
     
-The next step is to load the home page. To avoid hiding the loading screen before the page has been loaded, we initialize the frame in the `onLoading()` method of the start view. The following code shows how to initialize the default frame and navigate to the first page. In our case it is the `SamplePage` page which is located in the [[package]] `myPackage`: 
+In the `MainView` the framework is instructed to navigate to the home page. To avoid hiding the loading screen before the page has been loaded, we initialize the frame in the `onLoading()` method of the start view. The following code shows how to initialize the default frame and navigate to the first page. In our case it is the `SamplePage` page which is located in the [[package]] `myPackage`: 
 
     onLoading() {
         var frame = this.getViewElement("frame"); 
@@ -37,15 +37,24 @@ The next step is to load the home page. To avoid hiding the loading screen befor
 The following chapters show how the page `SamplePage` is implemented. 
 
 ### View HTML
-First, let's have a look at the HTML declaration of the `SamplePage` view which can be found in the file `myPackage/views/SamplePage.html`: 
+First, let's have a look at the HTML declaration of the view `SamplePage` which can be found in the file `myPackage/views/SamplePage.html`: 
 
     <div>
         <!-- Bindings to view model -->
-        <div>Firstname: <span vs-bind="firstName"></span></div>
-        <div>Lastname: <span vs-bind="lastName"></span></div>
+        <div>
+            <label>First name</label>
+            <input vs-bind="value: firstName" type="text" />
+        </div>
+        <div>
+            <label>Last name</label>
+            <input vs-bind="value: lastName" type="text" />
+        </div>
+        <div>
+            Full name: {{firstName}} {{lastName}}
+        </div>
         
-        <!-- Load other view (passing const value and observable as parameters) -->
-        <vs-other-view initial-count="5" last-name="{lastName}" />
+        <!-- Load sub view and pass a constant and an observable parameter -->
+        <vs-other-view initial-count="5" label="{lastName}" />
         
         <!-- Define HTML element with ID -->
         <div vs-id="myDiv"></div>
@@ -63,17 +72,25 @@ All bindable variables (also known as KnockoutJS observables) are declared and i
     export class SamplePageModel extends visto.VistoViewModel  {
         firstName = ko.observable<string>();
         lastName = ko.observable<string>();
+    }
+
+The following code shows the view model class of the `OtherView` view, to make clear how the passed parameters can be read: 
+
+    import visto = module("libs/Visto");
+    
+    export class OtherViewModel extends visto.VistoViewModel  {
+        label: KnockoutObservable<string>;
 
         initialize() {
-            // read one-time parameter
+            // read one-time-to-target parameter
             var initialCount = this.parameters.getNumber("initialCount");
             
-            // read observable parameter
-            this.lastName = this.parameters.getObservableString("lastName"); 
+            // read one-way-to-target bound parameter
+            this.label = this.parameters.getObservableString("label"); 
         }
     }
 
-As you can see, the provided parameters can be read using the view's or view model's `parameters` property. By calling `getObservableXyz()` or `getObservableArray()` it is possible to pass an observable object from the parent view into the sub view and let the sub view react to changes (one-way binding) or write values back (two-way binding). 
+As you can see, the provided parameters can be read using the view's or view model's `parameters` property. A parameter which must be read only once (one-time) can be read using the method `getNumber()`, `getString()`, etc. By calling `getObservableXyz()` or `getObservableArray()` it is possible to pass an observable object from the parent view into the sub view and let the sub view react to changes (one-way binding) or write values back (two-way binding). 
 
 Check out the page [[view model|View model]] and [[bindings|Bindings]] for more information. 
 

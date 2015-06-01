@@ -10,5 +10,8 @@ The parameters can be set using attributes on [[custom tags]]. These attributes 
 
 **Methods on the `Parameters` class:**
 
-- getString()/getObservableString()
-- TODO
+- getString(), getObservableString()
+- getNumber(), getObservableNumber()
+- getBoolean(), getObservableBoolean()
+- getObject<TObject>(), getObservableObject<TObject>()
+- getObservableArray<TItem>()

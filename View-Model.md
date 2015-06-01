@@ -15,8 +15,8 @@ Every view model must extend the class `ViewModel`:
 
 - [[Event methods|Event Methods]]
 - subscribe(observable, callback) 
-    - Subscribes the callback on the observable and adds the subscription to the collection of disposables 
-    - registers a changed callback on the observable. the view model holds a reference to the subscription and closes it on destroy... 
+    - Subscribes the callback on the observable and adds the subscription to the internal collection of disposables 
+    - Registers a change event callback on the observable. the view model holds a reference to the subscription and closes it on destroy... 
     - See also [[Avoiding memory leaks]]
 
 **Properties provided by the `ViewModel` base class:**
