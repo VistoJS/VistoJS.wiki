@@ -53,7 +53,7 @@ The framework knows the following attributes:
     - `vs-bind` and `data-bind` should not be used directly. Use custom `vs-*` tags instead as described below. 
 - `vs-*`
     - All other `vs-*` attributes are used to define a KnockoutJS bindings. Check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information. 
-    - Attributes with dashed are converted into camel case with a lower case first character. 
+    - Attributes with dashes are converted into camel case with a lower case first character. 
 
 Samples: 
       
