@@ -32,7 +32,7 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 			this.enable = this.parameters.getObservableBoolean("enable", true);
 			
 			this.subscribe(this.color, color => {
-				(<any>this.getElement("#picker")).spectrum("set", color);
+				(<any>this.getViewElement("picker")).spectrum("set", color);
 			});
 	
 			this.subscribe(this.enable, newEnable => {
