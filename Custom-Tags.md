@@ -58,11 +58,11 @@ The framework knows the following attributes:
 Samples: 
       
     <input vs-value="{selectedText}" vs-value-update="afterkeydown" />
-    <div vs-text="{myText}" vs-foo="myText"` />
+    <div vs-text="{myText}" vs-foo="myText" enabled="{true}" />
     <select vs-options="{items}" vs-options-caption="{$root.getString('labelSelection')}" />
 
 Output: 
 
     <input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />
-    <div data-bind="{text: myText, foo: 'myText'}" />
+    <div data-bind="{text: myText, foo: 'myText', enabled: true}" />
     <select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
