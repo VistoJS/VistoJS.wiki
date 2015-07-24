@@ -2,7 +2,7 @@ The simplest way to initialize and use jQuery widgets is in the [[view's "code-b
 
 	export class MySampleView extends visto.ViewBase {
 		onLoaded() {
-			this.getElement("#myDiv").accordion({ heightStyle: "content" }); 
+			this.getViewElement("myDiv").accordion({ heightStyle: "content" }); 
 		}
 		
 		...
@@ -37,7 +37,7 @@ The view "code-behind" class `ColorPicker.ts` looks as follows:
 	
 			this.subscribe(this.enable, newEnable => {
                 var enable = newEnable ? "enable" : "disable";
-				(<any>this.getElement("#picker")).spectrum(enable);
+				(<any>this.getViewElement("picker")).spectrum(enable);
 			});
 		}
 	
