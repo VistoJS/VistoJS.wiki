@@ -10,4 +10,4 @@ To avoid problems with multiple view instances you should never select an elemen
 
 To load the element in the view "code-behind" class, use the `getViewELement()` method: 
 
-    var element = this.getViewELement("myDiv");
+    var element = this.getViewElement("myDiv");
