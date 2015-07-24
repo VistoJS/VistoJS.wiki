@@ -8,7 +8,7 @@ An example with this problem is a custom binding which creates a jQuery accordio
         }
     };
     
-To run the code after the HTML is added to the DOM, it is possible to register a callback method. This method is called when the view has been added to the DOM: 
+To run some code after the HTML is added to the DOM, it is possible to register a callback method. This method is called when the view has been added to the DOM: 
 
     ko.bindingHandlers.myCustomBinding = {
         init: function (element, valueAccessor) {
