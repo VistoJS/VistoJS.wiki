@@ -57,7 +57,7 @@ Sometimes you need to translate values of a binding which is defined in HTML. On
 
 Note: `$root` is the current view model and `getString()` returns a string from the same package as the view model. The above tag can also be written as: 
 
-	<select vs-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
+	<select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
 
 ## Notification if user changes the language
 
