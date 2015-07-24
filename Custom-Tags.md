@@ -54,14 +54,15 @@ The framework knows the following attributes:
 - `vs-*`
     - All other `vs-*` attributes are used to define a KnockoutJS bindings. Check out the [KnockoutJS documentation](http://knockoutjs.com/documentation/introduction.html) for more information. 
     - Attributes with dashed are converted into camel case with a lower case first character. 
-    - Samples: 
-      
-          <input vs-value="{selectedText}" vs-value-update="afterkeydown" />
-          <div vs-text="{myText}" vs-foo="myText"` />
-          <select vs-options="{items}" vs-options-caption="{$root.getString('labelSelection')}" />
-        
-    - Output: 
 
-          <input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />
-          <div data-bind="{text: myText, foo: 'myText'}" />
-          <select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
+Samples: 
+      
+    <input vs-value="{selectedText}" vs-value-update="afterkeydown" />
+    <div vs-text="{myText}" vs-foo="myText"` />
+    <select vs-options="{items}" vs-options-caption="{$root.getString('labelSelection')}" />
+
+Output: 
+
+    <input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />
+    <div data-bind="{text: myText, foo: 'myText'}" />
+    <select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
