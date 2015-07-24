@@ -43,11 +43,11 @@ First, let's have a look at the HTML declaration of the view `SamplePage` which 
         <!-- Bindings to view model -->
         <div>
             <label>First name</label>
-            <input vs-bind="value: firstName" type="text" />
+            <input vs-value="firstName" type="text" />
         </div>
         <div>
             <label>Last name</label>
-            <input vs-bind="value: lastName" type="text" />
+            <input vs-value="lastName" type="text" />
         </div>
         <div>
             Full name: {{firstName}} {{lastName}}
@@ -60,7 +60,8 @@ First, let's have a look at the HTML declaration of the view `SamplePage` which 
         <div vs-id="myDiv"></div>
     </div>
 
-As you can see in the HTML code, it is possible to bind view model variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. The `vs-bind` attribute is the same attribute as the `data-bind` attribute known from KnockoutJS; just renamed to match the framework's naming style.
+As you can see in the HTML code, it is possible to bind view model variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. 
+The `vs-value` attribute gets converted into a `data-bind` attribute with a `value` key known from KnockoutJS. 
 
 Check out [[view HTML|View HTML]] for more information. 
 
