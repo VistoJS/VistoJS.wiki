@@ -1,7 +1,7 @@
 The framework knows the following custom attributes: 
 
 - `vs-id`: 
-    - Gets converted to an `id` attribute which is globally unique. See [[view HTML]] for more information. 
+    - Gets converted to an `id` attribute which is globally unique. The element can then be retrieved using the view's `getViewElement()` method. See [[view HTML]] for more information. 
 - `vs-translate` (same as `data-translate`)
     - Sets the inner HTML of the element to the translated string from the current package. 
 - `vs-bind` (same as `data-bind`)
