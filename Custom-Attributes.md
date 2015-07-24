@@ -1,4 +1,4 @@
-The framework knows the following attributes: 
+The framework knows the following custom attributes: 
 
 - `vs-id`: 
     - Gets converted to an `id` attribute which is globally unique. See [[view HTML]] for more information. 
