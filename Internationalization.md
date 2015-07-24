@@ -53,7 +53,7 @@ The second parameter `package` is required to inform the method from which [[pac
 
 Sometimes you need to translate values of a binding which is defined in HTML. One example is the "optionsCaption" property for the "options" binding, which shows a combobox caption. The following HTML code shows how to translate the property: 
 
-	<select vs-options="items" vs-options-caption="$root.getString('labelSelection')" />
+	<select vs-options="{items}" vs-options-caption="{ $root.getString('labelSelection') }" />
 
 Note: `$root` is the current view model and `getString()` returns a string from the same package as the view model. The above tag can also be written as: 
 
