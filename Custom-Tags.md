@@ -56,12 +56,12 @@ The framework knows the following attributes:
     - Attributes with dashed are converted into camel case with a lower case first character. 
     - Samples: 
       
-        `<input vs-value="{selectedText}" vs-value-update="afterkeydown" />`
-        `<div vs-text="{myText}" vs-foo="myText"` />
-        `<select vs-options="{items}" vs-options-caption="{$root.getString('labelSelection')}" />` 
+        <input vs-value="{selectedText}" vs-value-update="afterkeydown" />
+        <div vs-text="{myText}" vs-foo="myText"` />
+        <select vs-options="{items}" vs-options-caption="{$root.getString('labelSelection')}" />
         
     - Output: 
 
-        `<input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />`
-        `<div data-bind="{text: myText, foo: 'myText'}" />
-        `<select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />`
+        <input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />
+        <div data-bind="{text: myText, foo: 'myText'}" />
+        <select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
