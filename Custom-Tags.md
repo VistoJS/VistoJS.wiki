@@ -41,5 +41,5 @@ When the parameters also support one-way or two-way [[bindings]] (e.g. when pass
     var myObject = this.parameters.getObservableObject<any>("myObject");
     var myCollection = this.parameters.getObservableArray<any>("myCollection");
 
-Also see [[Custom Attributes]]
+Also see [[Custom Attributes]].
 
