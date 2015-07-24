@@ -1,4 +1,4 @@
-The simplest way to initialize and use jQuery widgets is in the [[view's "code-behind"|view]] class: 
+The simplest way to initialize and use jQuery widgets is in the [[view's "code-behind"|view]] class is by initializing them on an element inside the view: 
 
 	export class MySampleView extends visto.ViewBase {
 		onLoaded() {
