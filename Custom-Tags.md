@@ -1,3 +1,5 @@
+Related: [[Custom Attributes]]
+
 To load another view, you can use the custom tags provided by the framework: 
 
     <vs-my-view package="myPackage" path="myPath" label="MyLabel" value="{myValue}" />
@@ -40,6 +42,3 @@ When the parameters also support one-way or two-way [[bindings]] (e.g. when pass
     
     var myObject = this.parameters.getObservableObject<any>("myObject");
     var myCollection = this.parameters.getObservableArray<any>("myCollection");
-
-Also see [[Custom Attributes]].
-
