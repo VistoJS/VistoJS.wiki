@@ -1,3 +1,5 @@
+Related: [[Custom Tags]]
+
 The framework knows the following custom attributes: 
 
 - `vs-id`: 
@@ -21,5 +23,3 @@ Output:
     <input data-bind="value: selectedText, valueUpdate: 'afterkeydown'" />
     <div data-bind="{text: myText, foo: 'myStaticText', enabled: true}" />
     <select data-bind="options: items, optionsCaption: $root.getString('labelSelection')" />
-
-Also see [[Custom Tags]].
