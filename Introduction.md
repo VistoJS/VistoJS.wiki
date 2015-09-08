@@ -43,11 +43,11 @@ First, let's have a look at the HTML declaration of the view `SamplePage` which 
         <!-- Bindings to view model -->
         <div>
             <label>First name</label>
-            <input vs-value="firstName" type="text" />
+            <input vs-value="{firstName}" type="text" />
         </div>
         <div>
             <label>Last name</label>
-            <input vs-value="lastName" type="text" />
+            <input vs-value="{lastName}" type="text" />
         </div>
         <div>
             Full name: {{firstName}} {{lastName}}
