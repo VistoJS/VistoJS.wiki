@@ -61,7 +61,9 @@ First, let's have a look at the HTML declaration of the view `SamplePage` which 
     </div>
 
 As you can see in the HTML code, it is possible to bind view model variables to the UI and instantiate other views declaratively using [[custom tags|Custom Tags]]. 
-The `vs-value` attribute gets converted into a `data-bind` attribute with a `value` key known from KnockoutJS. 
+The `vs-value` attribute gets converted into a `data-bind` attribute with a `value` key known from KnockoutJS: 
+
+    data-bind="value: firstName"
 
 Check out [[view HTML|View HTML]] for more information. 
 
