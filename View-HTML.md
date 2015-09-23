@@ -11,3 +11,8 @@ To avoid problems with multiple view instances you should never select an elemen
 To load the element in the view "code-behind" class, use the `getViewELement()` method: 
 
     var element = this.getViewElement("myDiv");
+	
+If you need to generate view specific IDs, use the `[[viewId]]` placeholder which automatically gets replaced by the View ID. Sample: 
+
+	<label for="myInput_[[viewId]]">My label</label>
+	<input type="text" id="myInput_[[viewId]]" value="My text"></input>
