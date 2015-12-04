@@ -87,4 +87,5 @@ TODO
 
 	visto.getLanguageStrings = function (packageName, language, completed) {
 		...
+		completed({ "key1": "value1", "key2": "value2" });
 	}
