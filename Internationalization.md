@@ -80,3 +80,11 @@ Use the following code to get notified when the language changed:
 			// TODO: Implement your language-has-changed logic
 		}
 	}
+
+## Replace string loading method
+
+TODO
+
+	visto.getLanguageStrings = function (packageName, language, completed) {
+		...
+	}
