@@ -2,7 +2,11 @@ To translate an HTML element, simply use the `vs-translate` (or `data-translate`
 
 A part of the view `myPackage/views/MySampleView.html`: 
 
-	<span vs-translate="myText"></span>
+    <span vs-translate="myText"></span>
+
+This is the same as writing: 
+
+    {{getString('myText')}}
 
 To pass a translated string into a view, use the `getString()` method: 
 
