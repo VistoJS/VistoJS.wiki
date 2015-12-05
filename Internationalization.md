@@ -6,11 +6,11 @@ A part of the view `myPackage/views/MySampleView.html`:
 
 This is the same as writing: 
 
-    {{getString('myText')}}
+    {{translate('myText')}}
 
 To pass a translated string into a view, use the `getString()` method: 
 
-    <vs-my-view my-text="{getString('myText')}" />
+    <vs-my-view my-text="{translate('myText')}" />
 
 The content of the file `myPackage/languages/en.json`: 
 
